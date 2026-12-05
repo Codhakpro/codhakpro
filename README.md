@@ -19,7 +19,7 @@
 
 ## 🧬 `whoami`
 
-> **Cybersecurity 🛡️ • Python 🐍 • AI/ML 🤖**  
+> **Cybersecurity 🛡️ • Fullstack 🧑‍💻 • AI/ML 🤖**  
 > *Building quietly. Exploring what's beneath the surface.*
 
 I’m somewhere between code, security, AI, and whatever catches my curiosity next.
@@ -112,7 +112,6 @@ Creating clean, useful interfaces and applications while strengthening core prog
 
 <div>
 
-🎵 **Music** &nbsp; • &nbsp; 🎮 **Games** &nbsp; • &nbsp; 🎨 **Design** &nbsp; • &nbsp; 🧠 **Deep conversations** &nbsp; • &nbsp; 🌙 **Late-night ideas**
 
 </div>
 
